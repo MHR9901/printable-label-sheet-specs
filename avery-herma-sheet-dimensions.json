@@ -1,0 +1,93 @@
+[
+  {
+    "sku": "Avery 5160",
+    "paper": "US Letter (215.9x279.4 mm)",
+    "cols": 3,
+    "rows": 10,
+    "per_sheet": 30,
+    "label_w_mm": 66.68,
+    "label_h_mm": 25.4,
+    "margin_top_mm": 12.7,
+    "margin_left_mm": 4.76,
+    "pitch_x_mm": 69.85,
+    "pitch_y_mm": 25.4
+  },
+  {
+    "sku": "Avery 5163",
+    "paper": "US Letter (215.9x279.4 mm)",
+    "cols": 2,
+    "rows": 5,
+    "per_sheet": 10,
+    "label_w_mm": 101.6,
+    "label_h_mm": 50.8,
+    "margin_top_mm": 12.7,
+    "margin_left_mm": 4.0,
+    "pitch_x_mm": 106.36,
+    "pitch_y_mm": 50.8
+  },
+  {
+    "sku": "Avery 5164",
+    "paper": "US Letter (215.9x279.4 mm)",
+    "cols": 2,
+    "rows": 3,
+    "per_sheet": 6,
+    "label_w_mm": 101.6,
+    "label_h_mm": 84.67,
+    "margin_top_mm": 12.7,
+    "margin_left_mm": 4.0,
+    "pitch_x_mm": 106.36,
+    "pitch_y_mm": 84.67
+  },
+  {
+    "sku": "Avery L7160",
+    "paper": "ISO A4 (210x297 mm)",
+    "cols": 3,
+    "rows": 7,
+    "per_sheet": 21,
+    "label_w_mm": 63.5,
+    "label_h_mm": 38.1,
+    "margin_top_mm": 15.15,
+    "margin_left_mm": 7.2,
+    "pitch_x_mm": 66.0,
+    "pitch_y_mm": 38.1
+  },
+  {
+    "sku": "Avery L7163",
+    "paper": "ISO A4 (210x297 mm)",
+    "cols": 2,
+    "rows": 7,
+    "per_sheet": 14,
+    "label_w_mm": 99.1,
+    "label_h_mm": 38.1,
+    "margin_top_mm": 15.15,
+    "margin_left_mm": 4.65,
+    "pitch_x_mm": 101.6,
+    "pitch_y_mm": 38.1
+  },
+  {
+    "sku": "Herma 4270",
+    "paper": "ISO A4 (210x297 mm)",
+    "cols": 3,
+    "rows": 8,
+    "per_sheet": 24,
+    "label_w_mm": 70.0,
+    "label_h_mm": 37.0,
+    "margin_top_mm": 0.5,
+    "margin_left_mm": 0.0,
+    "pitch_x_mm": 70.0,
+    "pitch_y_mm": 37.0
+  },
+  {
+    "sku": "Avery 22806",
+    "paper": "US Letter (215.9x279.4 mm)",
+    "cols": 3,
+    "rows": 4,
+    "per_sheet": 12,
+    "label_w_mm": 50.8,
+    "label_h_mm": 50.8,
+    "margin_top_mm": 19.05,
+    "margin_left_mm": 15.88,
+    "pitch_x_mm": 66.68,
+    "pitch_y_mm": 63.5
+  }
+]
